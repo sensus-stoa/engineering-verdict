@@ -180,12 +180,11 @@ a workaround.
   examples were rejected in error, with the number of attempts and an
   uncertainty bound. The record is updated as the method grows; paid
   verifications reference the record version they ship under.
-  We call this published test the verifier track record. Gate status: the
-  record is published (V-EVTR-005, 2026-11-17), so paid verifications are
-  open; they reference the record version they ship under. The record's
-  verifier field reads "PENDING human sign-off" - that status describes the
-  record, not the gate: human sign-off is not part of the gate and remains
-  disclosed in the record's limitations.
+  We call this published test the verifier track record.
+- Availability: the procedure test is published (V-EVTR-005, 2026-11-17).
+  Paid verifications are not yet offered: the external reviewer, contract
+  form and payment terms are still being arranged. Human sign-off of the
+  record is pending and is disclosed in its limitations.
 - We are not physicists and not power engineers. Conclusions about the
   subject domain belong to a domain specialist.
 - Open examples of our work: the worked case
