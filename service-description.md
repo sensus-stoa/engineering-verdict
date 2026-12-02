@@ -21,14 +21,16 @@ we write exactly what is missing.
 on public artifacts, found by reading and mechanical checks; they are not runs
 of the eight-audit battery, and none of them involved commercial engagement.
 
-- FINAL-Bench weather archive: four elements in one config broke the loader;
+- [FINAL-Bench weather archive](https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1): four elements in one config broke the loader;
   README lead_days mismatch. Maintainer fixed both in commit d45a5d0f. Fix
   independently verified.
-- DemandCast Zenodo 2.0.0: release built before the population correction of
+- [DemandCast Zenodo 2.0.0](https://github.com/open-energy-transition/demandcast/issues/458): release built before the population correction of
   PR #443. Confirmed in writing by the maintainer; republication declined.
 - AnalyzeIt coverage check: a sample-size question led the maintainer to find
   error scaling by series level under fixed-size noise. Code changed,
-  before/after published. Owner-reported numbers.
+  before/after published. Owner-reported numbers. LinkedIn thread with the
+  company page; permalink not retrievable, LinkedIn account restricted since
+  27.11.2026.
 
 ## 2. Why this matters: an example
 

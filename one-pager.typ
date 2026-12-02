@@ -41,9 +41,9 @@ Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency.
 
 #text(size: 8.5pt, weight: "bold")[Confirmed on public artifacts (November 2026).]
 #text(size: 8.5pt)[
-- FINAL-Bench weather archive: four elements in one config broke the loader; README lead_days mismatch. Maintainer fixed both in commit d45a5d0f. Fix independently verified.
-- DemandCast Zenodo 2.0.0: release built before the population correction of PR #443. Confirmed in writing by the maintainer; republication declined.
-- AnalyzeIt coverage check: a sample-size question led the maintainer to find error scaling by series level under fixed-size noise. Code changed, before/after published. Owner-reported numbers.
+- #link("https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1")[FINAL-Bench weather archive]: four elements in one config broke the loader; README lead_days mismatch. Maintainer fixed both in commit d45a5d0f. Fix independently verified.
+- #link("https://github.com/open-energy-transition/demandcast/issues/458")[DemandCast Zenodo 2.0.0]: release built before the population correction of PR #443. Confirmed in writing by the maintainer; republication declined.
+- AnalyzeIt coverage check: a sample-size question led the maintainer to find error scaling by series level under fixed-size noise. Code changed, before/after published. Owner-reported numbers. (LinkedIn thread; permalink unavailable.)
 These are structural findings on public artifacts, found by reading and mechanical checks. They are not runs of the eight-audit battery. No commercial engagement.
 ]
 #v(7pt)
