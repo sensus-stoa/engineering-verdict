@@ -10,6 +10,14 @@ Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency.
 
 **YOU GET:** Confirmed / not confirmed / not enough data. Where the conclusion does not apply.
 
+## Confirmed on public artifacts (November 2026)
+
+- FINAL-Bench weather archive: four elements in one config broke the loader; README lead_days mismatch. Maintainer fixed both in commit d45a5d0f. Fix independently verified.
+- DemandCast Zenodo 2.0.0: release built before the population correction of PR #443. Confirmed in writing by the maintainer; republication declined.
+- AnalyzeIt coverage check: a sample-size question led the maintainer to find error scaling by series level under fixed-size noise. Code changed, before/after published. Owner-reported numbers.
+
+These are structural findings on public artifacts, found by reading and mechanical checks. They are not runs of the eight-audit battery. No commercial engagement.
+
 ## A typical failure
 
 The model showed 3% error in tests and 12% in production. The tests fed it the actual

@@ -39,6 +39,15 @@ Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency.
 )
 #v(10pt)
 
+#text(size: 8.5pt, weight: "bold")[Confirmed on public artifacts (November 2026).]
+#text(size: 8.5pt)[
+- FINAL-Bench weather archive: four elements in one config broke the loader; README lead_days mismatch. Maintainer fixed both in commit d45a5d0f. Fix independently verified.
+- DemandCast Zenodo 2.0.0: release built before the population correction of PR #443. Confirmed in writing by the maintainer; republication declined.
+- AnalyzeIt coverage check: a sample-size question led the maintainer to find error scaling by series level under fixed-size noise. Code changed, before/after published. Owner-reported numbers.
+These are structural findings on public artifacts, found by reading and mechanical checks. They are not runs of the eight-audit battery. No commercial engagement.
+]
+#v(7pt)
+
 #text(weight: "bold")[A typical failure.] The model showed 3% error in tests and 12% in production.
 The tests fed it the actual weather for the same day. In production only the forecast
 is available in advance. The model was looking into the future, and the test did not catch it.

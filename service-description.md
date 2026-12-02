@@ -17,6 +17,19 @@ The result is a written report with one of three outcomes: the claim is
 confirmed, not confirmed, or there is not enough data. In the last case
 we write exactly what is missing.
 
+**Confirmed on public artifacts (November 2026).** Three structural findings
+on public artifacts, found by reading and mechanical checks; they are not runs
+of the eight-audit battery, and none of them involved commercial engagement.
+
+- FINAL-Bench weather archive: four elements in one config broke the loader;
+  README lead_days mismatch. Maintainer fixed both in commit d45a5d0f. Fix
+  independently verified.
+- DemandCast Zenodo 2.0.0: release built before the population correction of
+  PR #443. Confirmed in writing by the maintainer; republication declined.
+- AnalyzeIt coverage check: a sample-size question led the maintainer to find
+  error scaling by series level under fixed-size noise. Code changed,
+  before/after published. Owner-reported numbers.
+
 ## 2. Why this matters: an example
 
 A company forecasts electricity consumption one day ahead in order to buy
