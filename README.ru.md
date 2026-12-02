@@ -2,7 +2,7 @@
 
 > 🇬🇧 [English version](README.md)
 
-Евгений Долгов. 15 лет бэкенд и архитектура. Один человек, не агентство.
+Евгений Долгов. 15 лет бэкенд и архитектура. Один человек, не агентство. «Мы» ниже — автор страницы; к платной работе подключается внешний рецензент.
 
 **ВЫ ДАЁТЕ:** Одно утверждение. Код и настройки. Данные или запуск у вас.
 
@@ -49,7 +49,7 @@ github.com/sensus-stoa/energy-verdict-track-record. Версия рекорда
 - Что это за пример: полный разобранный случай того же метода - claims (C-01..C-05), evidence bundle, вердикт V-PTM-001, список ограничений. Схемы в schemas/ выведены из него.
 - Протокол проверки: [https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust](https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust)
 - Подробное описание: [https://github.com/sensus-stoa/engineering-verdict/blob/main/service-description.ru.md](https://github.com/sensus-stoa/engineering-verdict/blob/main/service-description.ru.md)
-- Связь: beattle1984@gmail.com · LinkedIn [https://www.linkedin.com/in/evgeny-dolgov-research/](https://www.linkedin.com/in/evgeny-dolgov-research/)
+- Связь: beattle1984@gmail.com · LinkedIn [https://www.linkedin.com/in/evgeny-dolgov-research/](https://www.linkedin.com/in/evgeny-dolgov-research/) — аккаунт ограничен с 27.11.2026; надёжный канал — почта.
 
 ---
 

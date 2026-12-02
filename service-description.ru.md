@@ -190,7 +190,7 @@
 можете предоставить. Ответим, подходит ли задача и что нужно для оценки.
 Если не подходит — скажем прямо.
 
-Связь: beattle1984@gmail.com, [LinkedIn](https://www.linkedin.com/in/evgeny-dolgov-research/).
+Связь: beattle1984@gmail.com, [LinkedIn](https://www.linkedin.com/in/evgeny-dolgov-research/) (аккаунт ограничен с 27.11.2026; надёжный канал — почта).
 Спорные вопросы и неоднозначные ситуации решает человек, не автоматика.
 
 ---

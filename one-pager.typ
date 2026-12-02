@@ -26,7 +26,7 @@
   Verifying one claim about your model
 ]
 #v(3pt)
-Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency.
+Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency. ("We" = the author; paid work adds an external reviewer.)
 #v(9pt)
 
 #grid(
@@ -95,5 +95,5 @@ is available in advance. The model was looking into the future, and the test did
   Example: #link("https://" + repo-example)[#repo-example] - synthetic data; not yet tested on real power-sector data \
   Verification protocol: #link("https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust")[https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust] \
   Detailed description: #link(details-url)[#details-url] \
-  Contact: #contact-email · LinkedIn #link(contact-linkedin)[#contact-linkedin]
+  Contact: #contact-email · LinkedIn #link(contact-linkedin)[#contact-linkedin] (restricted since 27.11; email preferred)
 ]

@@ -26,7 +26,7 @@
   Проверка одного утверждения о вашей модели
 ]
 #v(3pt)
-Евгений Долгов. 15 лет бэкенд и архитектура. Один человек, не агентство.
+Евгений Долгов. 15 лет бэкенд и архитектура. Один человек, не агентство. («Мы» — автор; к платной работе подключается внешний рецензент.)
 #v(9pt)
 
 #grid(
@@ -95,5 +95,5 @@
   Пример: #link("https://" + repo-example)[#repo-example] - синтетические данные; проверок на данных энергетики пока не было \
   Протокол проверки: #link("https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust")[https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust] \
   Подробное описание: #link(details-url)[#details-url] \
-  Связь: #contact-email · LinkedIn #link(contact-linkedin)[#contact-linkedin]
+  Связь: #contact-email · LinkedIn #link(contact-linkedin)[#contact-linkedin] (ограничен с 27.11; надёжнее почта)
 ]

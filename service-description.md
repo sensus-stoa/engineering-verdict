@@ -200,7 +200,7 @@ Write which claim about your model you want to verify and what you can
 provide. We will answer whether the task fits and what is needed for
 an estimate. If it does not fit - we will say so directly.
 
-Contact: beattle1984@gmail.com, [LinkedIn](https://www.linkedin.com/in/evgeny-dolgov-research/).
+Contact: beattle1984@gmail.com, [LinkedIn](https://www.linkedin.com/in/evgeny-dolgov-research/) (account restricted since 27.11.2026; email is the reliable path).
 Disputes and ambiguous situations are decided by a person, not
 by automation.
 

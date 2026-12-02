@@ -2,7 +2,7 @@
 
 > 🇷🇺 [Русская версия](README.ru.md)
 
-Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency.
+Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency. "We" below means the author; for paid work an external reviewer is engaged.
 
 **YOU PROVIDE:** One claim. Code and settings. Data, or a run on your side.
 
@@ -48,7 +48,7 @@ We do not train the model. We do not issue a certificate. We do not promise it w
 - What the example is: a complete worked case of the same method - claims (C-01..C-05), an evidence bundle, the verdict V-PTM-001, and the limitations list. The schemas in schemas/ were derived from it.
 - Verification protocol: [https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust](https://github.com/sensus-stoa/permutation-test-ml/tree/main/trust)
 - Detailed description: [https://github.com/sensus-stoa/engineering-verdict/blob/main/service-description.md](https://github.com/sensus-stoa/engineering-verdict/blob/main/service-description.md)
-- Contact: beattle1984@gmail.com · LinkedIn [https://www.linkedin.com/in/evgeny-dolgov-research/](https://www.linkedin.com/in/evgeny-dolgov-research/)
+- Contact: beattle1984@gmail.com · LinkedIn [https://www.linkedin.com/in/evgeny-dolgov-research/](https://www.linkedin.com/in/evgeny-dolgov-research/) - account restricted since 27.11.2026; email is the reliable path.
 
 ---
 
