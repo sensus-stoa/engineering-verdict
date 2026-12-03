@@ -16,6 +16,8 @@ Evgeniy Dolgov. 15 years in backend and architecture. One person, not an agency.
 - [DemandCast Zenodo 2.0.0](https://github.com/open-energy-transition/demandcast/issues/458): release built before the population correction of PR #443. Confirmed in writing by the maintainer; republication declined.
 - AnalyzeIt coverage check: a sample-size question led the maintainer to find error scaling by series level under fixed-size noise. Code changed, before/after published. Owner-reported numbers. (LinkedIn thread with the company page; permalink not retrievable, LinkedIn account restricted since 27.11.2026.)
 
+Primary artifacts: https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1 (FINAL-Bench), https://github.com/open-energy-transition/demandcast/issues/458 (DemandCast); AnalyzeIt: LinkedIn thread, permalink unavailable (account restricted).
+
 These are structural findings on public artifacts, found by reading and mechanical checks. They are not runs of the eight-audit battery. No commercial engagement.
 
 ## A typical failure

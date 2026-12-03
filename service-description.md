@@ -32,6 +32,8 @@ of the eight-audit battery, and none of them involved commercial engagement.
   company page; permalink not retrievable, LinkedIn account restricted since
   27.11.2026.
 
+Primary artifacts: https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1 (FINAL-Bench), https://github.com/open-energy-transition/demandcast/issues/458 (DemandCast); AnalyzeIt: LinkedIn thread, permalink unavailable (account restricted).
+
 ## 2. Why this matters: an example
 
 A company forecasts electricity consumption one day ahead in order to buy

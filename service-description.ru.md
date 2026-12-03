@@ -32,6 +32,8 @@
   LinkedIn со страницей компании; пермалинк недоступен — аккаунт LinkedIn
   ограничен с 27.11.2026.
 
+Первичные артефакты: https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1 (FINAL-Bench), https://github.com/open-energy-transition/demandcast/issues/458 (DemandCast); AnalyzeIt — тред в LinkedIn, пермалинк недоступен (аккаунт ограничен).
+
 ## 2. Зачем это нужно: пример
 
 Компания прогнозирует потребление электричества на сутки вперёд, чтобы

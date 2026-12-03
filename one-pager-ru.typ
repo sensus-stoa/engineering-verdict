@@ -41,9 +41,9 @@
 
 #text(size: 8.5pt, weight: "bold")[Подтверждено на публичных артефактах (ноябрь 2026).]
 #text(size: 8.5pt)[
-- #link("https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1")[FINAL-Bench weather archive]: четыре элемента в одном конфиге ломали загрузчик; расхождение lead_days в README. Мейнтейнер исправил оба пункта в коммите d45a5d0f. Исправление проверено независимо.
-- #link("https://github.com/open-energy-transition/demandcast/issues/458")[DemandCast Zenodo 2.0.0]: релиз собран до поправки населения из PR #443. Подтверждено мейнтейнером письменно; републикация отклонена.
-- AnalyzeIt coverage check: вопрос о размере выборки привёл мейнтейнера к находке масштабирования ошибки по уровню ряда при фиксированном размере шума. Код изменён, версии до и после опубликованы. Числа — авторские. (Тред в LinkedIn; пермалинк недоступен.)
+- #link("https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1")[huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive/discussions/1] - FINAL-Bench weather archive: четыре элемента в одном конфиге ломали загрузчик; расхождение lead_days в README. Исправлено в коммите d45a5d0f, проверено независимо.
+- #link("https://github.com/open-energy-transition/demandcast/issues/458")[github.com/open-energy-transition/demandcast/issues/458] - DemandCast Zenodo 2.0.0: релиз собран до поправки населения из PR #443. Подтверждено мейнтейнером письменно; републикация отклонена.
+- AnalyzeIt coverage check, тред в LinkedIn (пермалинк недоступен): вопрос о размере выборки привёл мейнтейнера к находке масштабирования ошибки по уровню ряда при фиксированном размере шума. Код изменён, версии до и после опубликованы. Числа — авторские.
 Это структурные находки на публичных артефактах, найденные чтением и механическими проверками. Это не прогоны батареи из восьми аудитов. Коммерческого вовлечения не было.
 ]
 #v(7pt)
